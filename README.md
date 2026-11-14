@@ -14,7 +14,7 @@ Projeto feito para praticar consumo de API com `fetch` e a passagem de um design
 
 🔗 **Deploy:** _em breve_
 
-🎨 **Design no Figma:** _adicione o link aqui_
+🎨 **Design no Figma:** _em breve_
 
 ---
 
