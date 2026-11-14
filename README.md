@@ -8,7 +8,7 @@ Projeto feito para praticar consumo de API com `fetch` e a passagem de um design
 
 ## 📸 Preview
 
-> _Adicione aqui um print ou GIF do site._
+> _Será adicionado imagem em breve._
 
 <!-- ![Preview do site](./preview.png) -->
 
