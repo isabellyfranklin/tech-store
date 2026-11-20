@@ -1,0 +1,112 @@
+@use "../../styles/variables" as *;
+
+.card {
+  max-width: 310px;
+  background-color: $card-bg;
+  border: 1px solid #30303e;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.imageWrapper {
+  position: relative;
+  padding: 16px;
+}
+
+.imagem {
+  width: 100%;
+}
+
+.discount {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: $primary;
+  color: $text;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.favorite {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 999px;
+  background-color: $bg;
+  color: $text;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nameBrand {
+  color: $text-secondary;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.nameProduct {
+  color: $text;
+  font-size: 16px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+
+.stars {
+  color: $text-secondary;
+  font-size: 12px;
+}
+
+.prices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oldPrice {
+  color: $text-secondary;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.price {
+  color: $text;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.descriptionPrice {
+  color: $text-secondary;
+  font-size: 11px;
+}
+
+.stock {
+  color: $text-secondary;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.button {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  color: $text;
+  background-color: $primary;
+  line-height: 130%;
+}
