@@ -1,0 +1,147 @@
+@use "../../styles/variables" as *;
+
+.mainHeader {
+  width: 100%;
+  max-width: $container;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mainTitles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mainTitles h2 {
+  color: $text;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.mainHeader p {
+  color: $text-secondary;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.container .release {
+  color: $primary;
+  font-size: 13px;
+}
+
+.listProducts {
+  display: flex;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.listFilters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  color: $text-secondary;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.active {
+  color: $text;
+  background-color: $primary;
+}
+
+.totalProducts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.totalProducts .products {
+  color: $text-secondary;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.sort {
+  display: flex;
+  gap: 9px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: $text-secondary;
+  border: 1px solid #30303e;
+}
+
+.sort label {
+  color: $text-secondary;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.sort select {
+  background-color: transparent;
+  border: none;
+  color: $text-secondary;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+option {
+  background-color: $card-bg;
+  color: $text;
+  border: none;
+
+  &:hover {
+    background-color: $primary;
+  }
+}
+
+@media (max-width: $mobile) {
+  .mainHeader {
+    gap: 20px;
+  }
+
+  .mainTitles h2 {
+    max-width: 300px;
+    font-size: 27px;
+  }
+
+  .mainTitles p {
+    font-size: 14px;
+  }
+
+  .release {
+    display: none;
+  }
+
+  .listProducts {
+    overflow-x: auto;
+  }
+
+  .listFilters {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .products{
+    font-size: 12px;
+  }
+
+  .sort label{
+    display: none;
+  }
+
+}

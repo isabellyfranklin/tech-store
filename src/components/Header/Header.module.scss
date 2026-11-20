@@ -100,12 +100,12 @@
 
   .content {
     flex-wrap: wrap;     
-    row-gap: 16px;        // espaço entre a linha de cima e a de baixo
-    padding: 16px;        // respiro nas bordas do celular
+    row-gap: 16px;       
+    padding: 16px;       
   }
 
   .contentSearch {
-    order: 1;             // vai para o final
-    max-width: 100%;      // tira o limite de 540 que vale no desktop
+    order: 1;             
+    max-width: 100%;      
   }
 }
