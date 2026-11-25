@@ -1,6 +1,7 @@
 @use "../../styles/variables" as *;
 
 .card {
+  width: 100%;
   max-width: 310px;
   background-color: $card-bg;
   border: 1px solid #30303e;
@@ -109,4 +110,36 @@
   color: $text;
   background-color: $primary;
   line-height: 130%;
+}
+
+@media (max-width: $mobile) {
+  .card{
+    max-width: 180px;
+  }
+
+  .nameBrand, .oldPrice{
+    font-size: 11px;
+  }
+
+  .nameProduct{
+    font-size: 13px;
+  }
+
+  .stars{
+    font-size: 11px;
+  }
+
+  .price{
+    font-size: 20px
+  }
+
+  .descriptionPrice{
+    font-size: 10px;
+  }
+
+  .button{
+    font-size: 12px;
+  }
+
+
 }

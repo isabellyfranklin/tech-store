@@ -3,6 +3,8 @@ import ProductCard from "../ProductCard/ProductCard";
 import ProductsHeader from "../ProductsHeader/ProductsHeader";
 import styles from "./ProductsSection.module.scss";
 import type { Product } from "../../types/product";
+import Pagination from "../Pagination/Pagination";
+import HelpBanner from "../HelpBanner/HelpBanner";
 
 export default function ProductsSection() {
   const [produtos, setProdutos] = useState<Product[]>([]);
@@ -13,7 +15,7 @@ export default function ProductsSection() {
     async function buscarProduto() {
       try {
         const resposta = await fetch(
-          "https://dummyjson.com/products/category/smartphones",
+          "https://dummyjson.com/products/category/smartphones?limit=8",
         );
 
         if(!resposta.ok){
@@ -63,6 +65,9 @@ export default function ProductsSection() {
           </li>
         ))}
       </ul>
+
+      <Pagination/>
+      <HelpBanner/>
     </section>
   );
 }
