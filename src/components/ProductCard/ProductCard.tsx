@@ -13,7 +13,12 @@ interface ProductCardProps {
 
 const DOLLAR = 5; 
 
+
 export default function ProductCard( {thumbnail, title, brand, rating, price, discountPercentage, stock}:ProductCardProps ) {
+
+  const oldPrice = price * DOLLAR;
+  const finalPrice = oldPrice - (oldPrice * discountPercentage) / 100;
+
   return (
     <article className={styles.card}>
       <div className={styles.imageWrapper}>
@@ -37,16 +42,18 @@ export default function ProductCard( {thumbnail, title, brand, rating, price, di
       <div className={styles.description}>
         <span className={styles.nameBrand}>{brand}</span>
         <h3 className={styles.nameProduct}>{title}</h3>
-        <span className={styles.stars} aria-label="Avaliação 4.8 de 5">
+        <span className={styles.stars} aria-label={`Avaliação ${rating} de 5`}>
           ★ {rating}
         </span>
       </div>
 
       <div className={styles.prices}>
-        <s className={styles.oldPrice}>R$ 7.500,00</s>
+        <s className={styles.oldPrice}>
+         {oldPrice.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
+        </s>
         <strong className={styles.price}>R${DOLLAR * price}</strong>
         <p className={styles.descriptionPrice}>
-          à vista no Pix • 5% já aplicado
+         {finalPrice.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}
         </p>
       </div>
 

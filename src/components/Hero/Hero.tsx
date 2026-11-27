@@ -31,8 +31,10 @@ export default function Hero() {
           <span className={styles.topTitle}>Seu próximo upgrade</span>
 
           <h1 className={styles.mainTitle}>
-            Mais potência. Novas possibilidades.
-          </h1>
+            Mais potência. <br />
+            Novas <br/>
+            possibilidades.
+            </h1>
 
           <p className={styles.bottomTitle}>
             Smartphones que acompanham o seu ritmo. Encontre seu próximo 

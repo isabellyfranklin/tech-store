@@ -15,7 +15,7 @@ export default function ProductsSection() {
     async function buscarProduto() {
       try {
         const resposta = await fetch(
-          "https://dummyjson.com/products/category/smartphones?limit=8",
+          "https://dummyjson.com/products/category/smartphones?limit=12",
         );
 
         if(!resposta.ok){
@@ -44,8 +44,6 @@ export default function ProductsSection() {
     return <p>{erro}</p>;
   }
   
-
-
   return (
     <section className={styles.showcase}>
       <ProductsHeader />
