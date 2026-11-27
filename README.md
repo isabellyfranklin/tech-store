@@ -1,6 +1,6 @@
 # 🖥️ Tech Store
 
-Site de produtos de tecnologia que consome a API pública [DummyJSON](https://dummyjson.com). Mostra uma lista de produtos e, ao clicar em **Comprar**, abre a página de detalhes do produto.
+Loja de produtos de tecnologia que consome a API pública [DummyJSON](https://dummyjson.com). O design foi criado no Figma e transformado em código com React, TypeScript e SCSS, com versões para desktop e mobile.
 
 Projeto feito para praticar consumo de API com `fetch` e a passagem de um design do Figma para o código.
 
@@ -8,22 +8,25 @@ Projeto feito para praticar consumo de API com `fetch` e a passagem de um design
 
 ## 📸 Preview
 
-> _Será adicionado imagem em breve._
+<!-- Quando tiver o print, apague a linha de baixo e tire o comentário da imagem -->
+> _Imagem em breve._
 
-<!-- ![Preview do site](./preview.png) -->
+<!-- ![Preview do site](./docs/preview-desktop.png) -->
 
-🔗 **Deploy:** _em breve_
+🔗 **Deploy:** [Ver site](https://isabellyfranklin.github.io/tech-store/)
 
-🎨 **Design no Figma:** _em breve_
+🎨 **Design no Figma:** [Ver design](https://www.figma.com/design/vzkJiv2fiv66cLDO2GLgyh/)
 
 ---
 
 ## ✨ Funcionalidades
 
-- Listagem de produtos de tecnologia vindos da API
-- Página de detalhes com imagem, nome, descrição e preço
-- Botão para voltar à lista
-- Layout responsivo (desktop e mobile)
+- Vitrine de smartphones carregados da API
+- Mensagens de carregamento e de erro durante a busca dos produtos
+- Preço convertido para reais, com o desconto calculado a partir da API
+- Cards de produto reutilizáveis, com props tipadas
+- Filtros por categoria, ordenação e paginação (visual)
+- Layout responsivo (desktop e mobile), fiel ao design do Figma
 - Tema dark
 
 ---
@@ -33,6 +36,8 @@ Projeto feito para praticar consumo de API com `fetch` e a passagem de um design
 - React
 - TypeScript
 - Vite
+- SCSS (CSS Modules)
+- Lucide React e React Icons
 - Figma
 - API DummyJSON
 
@@ -64,14 +69,27 @@ Os produtos vêm da [DummyJSON](https://dummyjson.com/docs/products), uma API gr
 
 | Endpoint | O que retorna |
 |---|---|
-| `GET /products/category/smartphones` | Lista de produtos da categoria |
-| `GET /products/{id}` | Detalhes de um produto |
+| `GET /products/category/smartphones` | Lista de smartphones |
+
+Os preços da API estão em dólar e são convertidos para reais com uma cotação fixa, apenas para fins de estudo.
 
 ---
 
 ## 📚 O que aprendi
 
-> _Projeto em andamento! _
+- Buscar dados de uma API com `fetch` e `async/await` dentro do `useEffect`
+- Guardar e atualizar dados na tela com `useState`
+- Tratar carregamento e erro com `try / catch / finally`
+- Passar dados entre componentes com props e tipar com interfaces do TypeScript
+- Renderizar listas com `map` (inclusive um `map` dentro de outro) e mostrar conteúdo condicional com ternária
+- Ler o Figma e transformar em CSS: diferença entre Preencher, Envolver e Fixo, padding, gap e `max-width`
+- Criar layouts responsivos com flexbox, CSS Grid e media queries
+- Organizar estilos com SCSS, variáveis e CSS Modules
 
+---
 
+## 👩‍💻 Autora
 
+Feito por **Isabelly Franklin**
+
+[![GitHub](https://img.shields.io/badge/GitHub-isabellyfranklin-181717?logo=github)](https://github.com/isabellyfranklin)
